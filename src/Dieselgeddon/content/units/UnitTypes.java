@@ -21,10 +21,10 @@ public class UnitTypes{
   public static void load(){
     walkingaa = new UnitType("walkingaa"){{
       speed = 2f;
-      hitsize = 10f;
+      hitSize = 10f;
       health = 100;
       stepSoundVolume = 0.5f;
-      legcount = 5;
+      legCount = 5;
       legMoveSpace = 10f;
       legPairOffset = 3;
       legLength = 50f;
