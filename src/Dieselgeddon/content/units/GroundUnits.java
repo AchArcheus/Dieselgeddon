@@ -10,7 +10,19 @@ public class UnitTypes{
       hitsize = 10f;
       health = 100;
       stepSoundVolume = 0.5f;
-
+      legcount = 5;
+      legMoveSpace = 10f;
+      legPairOffset = 3;
+      legLength = 50f;
+      legExtension = -20;
+      legBaseOffset = 4f;
+      legSpeed = 2f;
+      legSplashDamage = 5;
+      legSplashRange = 5;
+      hovering = false;
+      shadowElevation = 0.95f;
+      groundLayer = Layer.legUnit;
+      
       weapons.add(new Weapon("turret"){{
         reload = 10f;
         x = 0f;
