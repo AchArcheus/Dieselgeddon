@@ -15,8 +15,9 @@ import mindustry.world.meta.*;
 
 public class UnitTypes{
   // legs
-  public static @EntityDef({Unitc.class, Legsc.class}) UnitType walkingaa;
+  public static UnitType walkingaa;
 
+  
   public static void load(){
     walkingaa = new UnitType("walkingaa"){{
       speed = 2f;
