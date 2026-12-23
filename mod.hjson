@@ -1,14 +1,14 @@
 #the mod name as displayed in-game
-displayName: "Mod"
+displayName: "Dieselgeddon"
 
 #the internal name of your mod
-name: "mindustry-mod"
+name: "dieselgeddon-mod"
 
 #your name
 author: "AchArcheus"
 
 #the fully qualified main class of the mod
-main: "mod.ExampleJavaMod"
+main: "dieselgeddon.Dieselgeddon"
 
 #the mod description as seen in the mod dialog
 description: "Newbie tries to make a mod"
