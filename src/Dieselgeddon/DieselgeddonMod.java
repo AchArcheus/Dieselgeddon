@@ -6,7 +6,7 @@ import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
 
-import dieselgeddon.content.*;
+import dieselgeddon.content.unitTypes;
 
 public class DieselgeddonMod extends Mod{
 
