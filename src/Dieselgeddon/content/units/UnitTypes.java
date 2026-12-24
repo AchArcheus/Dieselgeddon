@@ -42,7 +42,7 @@ public class UnitTypes{
         x = 0f;
         y = 0f;
         top = true;
-        ejectEffect = Fx.casing1;
+        //ejectEffect = Fx.casing1;
         bullet = new BasicBulletType(2.5f, 9){{
           width = 7f;
           height = 9f;
