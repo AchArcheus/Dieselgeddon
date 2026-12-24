@@ -13,7 +13,7 @@ import mindustry.type.unit.*;
 import mindustry.type.weapons.*;
 import mindustry.world.meta.*;
 
-public class UnitTypes{
+public class unitTypes{
   // legs
   public static UnitType walkingaa;
 
