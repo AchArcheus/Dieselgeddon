@@ -1,4 +1,4 @@
-package Dieselgeddon.content;
+package Dieselgeddon.content.UnitTypes;
 
 import mindustry.entities.*;
 import mindustry.entities.abilities.*;
