@@ -14,6 +14,9 @@ import mindustry.type.weapons.*;
 import mindustry.world.meta.*;
 //import mindustry.world.*;
 
+import static mindustry.Vars.*;
+import static mindustry.type.ItemStack.*;
+
 public class turretBlocks{
   public static ItemTurret anaturret;
 
