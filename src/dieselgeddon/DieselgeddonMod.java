@@ -27,7 +27,7 @@ public class DieselgeddonMod extends Mod{
                 dialog.cont.button("I see", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
-        });*/
+        });
     }*/
     @Override
     public void loadContent(){
