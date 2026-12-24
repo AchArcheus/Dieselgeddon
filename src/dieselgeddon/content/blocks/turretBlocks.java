@@ -12,16 +12,16 @@ import mindustry.type.*;
 import mindustry.type.unit.*;
 import mindustry.type.weapons.*;
 import mindustry.world.meta.*;
-import mindustry.world.*;
+//import mindustry.world.*;
 
 public class turretBlocks{
-  public static itemTurret anaturret;
+  public static ItemTurret anaturret;
 
   public static void load(){
-    anaturret = new itemTurret("anaturret"){{
-      requirements(with(items.coal, 50));
+    anaturret = new ItemTurret("anaturret"){{
+      requirements(with(Items.coal, 50));
       ammo(
-        items.copper, new BasicBulletType(2.5f, 9){{
+        Items.copper, new BasicBulletType(2.5f, 9){{
           width = 30f;
           height = 2f;
           lifetime = 30f;
