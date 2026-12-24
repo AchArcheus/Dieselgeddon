@@ -10,9 +10,11 @@ import dieselgeddon.content.units.*;
 import dieselgeddon.content.blocks.*;
 
 public class DieselgeddonMod extends Mod{
-
+    
     public DieselgeddonMod(){
-        Log.info("Loaded ExampleJavaMod constructor.");
+        public static Mods.LoadedMod MOD;
+        public static final boolean DEBUG = true;
+        /*Log.info("Loaded ExampleJavaMod constructor.");
 
         //listen for game load event
         Events.on(ClientLoadEvent.class, e -> {
@@ -25,12 +27,14 @@ public class DieselgeddonMod extends Mod{
                 dialog.cont.button("I see", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
-        });
+        });*/
     }
 
     @Override
     public void loadContent(){
         Log.info("Loading some example content.");
+        unitTypes.load();
+        turretBlocks.load();
     }
 
 }
