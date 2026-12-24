@@ -28,13 +28,12 @@ public class DieselgeddonMod extends Mod{
                 dialog.show();
             });
         });*/
-    };
 
-    @Override
-    public void loadContent(){
-        Log.info("Loading some example content.");
-        unitTypes.load();
-        turretBlocks.load();
-    };
-
-};
+        @Override
+        public void loadContent(){
+            Log.info("Loading some example content.");
+            unitTypes.load();
+            turretBlocks.load();
+        }
+    }
+}
