@@ -23,7 +23,6 @@ public class turretBlocks{
 
   public static void load(){
     anaturret = new ItemTurret("anaturret"){{
-      requirements(with(Items.coal, 50));
       ammo(
         Items.copper, new BasicBulletType(2.5f, 9){{
           width = 30f;
