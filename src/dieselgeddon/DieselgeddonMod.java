@@ -1,4 +1,4 @@
-package example;
+package dieselgeddon;
 
 import arc.*;
 import arc.util.*;
