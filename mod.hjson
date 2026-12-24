@@ -8,7 +8,7 @@ name: "dieselgeddon"
 author: "AchArcheus"
 
 #the fully qualified main class of the mod
-main: "dieselgeddon.Dieselgeddon"
+main: "dieselgeddon.DieselgeddonMod"
 
 #the mod description as seen in the mod dialog
 description: "Newbie tries to make a mod"
