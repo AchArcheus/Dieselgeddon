@@ -7,6 +7,7 @@ import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
 
 import dieselgeddon.content.units.*;
+import dieselgeddon.content.blocks.*;
 
 public class DieselgeddonMod extends Mod{
 
