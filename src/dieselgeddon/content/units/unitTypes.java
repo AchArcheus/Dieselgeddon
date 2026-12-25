@@ -27,7 +27,7 @@ public class unitTypes{
       legCount = 5;
       legMoveSpace = 10f;
       legPairOffset = 3;
-      legLength = 50f;
+      legLength = 10f;
       legExtension = -20;
       legBaseOffset = 4f;
       legSpeed = 2f;
@@ -38,7 +38,7 @@ public class unitTypes{
       groundLayer = Layer.legUnit;
       
       weapons.add(new Weapon("turret"){{
-        reload = 10f;
+        reload = 5f;
         x = 0f;
         y = 0f;
         top = true;
